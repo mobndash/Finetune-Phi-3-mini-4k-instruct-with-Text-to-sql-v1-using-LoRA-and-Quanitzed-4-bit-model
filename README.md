@@ -128,5 +128,5 @@ The fine-tuning pipeline builds on top of **Microsoft’s Phi-3-Mini-4k-Instruct
 ---
 
 ## 🧠 Testing
-![Test Cases](assets/b.png)
-![Test Cases Output](assets/a.png)
+![Test Cases](b.png)
+![Test Cases Output](a.png)
