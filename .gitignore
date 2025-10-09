@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.DS_Store
+*.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Model checkpoints / weights
+*.bin
+*.pt
+*.safetensors
+*.ckpt
+*.h5
+
+# Training outputs
+outputs/
+runs/
+logs/
+wandb/
+
+# Datasets and cache
+data/
+datasets/
+cache/
+huggingface/
+
+# Jupyter notebook autosaves
+.ipynb_checkpoints/
+
+# System / IDE
+.idea/
+.vscode/
+*.swp
+
+microsoft/
+Phi-3-mini-4k-instruct_final_/
+finevenv/
