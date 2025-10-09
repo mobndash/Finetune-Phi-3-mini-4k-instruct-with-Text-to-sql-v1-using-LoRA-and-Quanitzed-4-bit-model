@@ -127,6 +127,6 @@ The fine-tuning pipeline builds on top of **Microsoft’s Phi-3-Mini-4k-Instruct
 
 ---
 
-Would you like me to **integrate this Architecture block** seamlessly into your full `README.md` (with formatting adjusted for GitHub display)?  
-I can reflow the document so it’s professional, visually clear, and ready to commit.
-
+## 🧠 Testing
+![Test Cases](assets/b.png)
+![Test Cases Output](assets/a.png)
